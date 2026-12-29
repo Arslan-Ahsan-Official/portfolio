@@ -1,0 +1,381 @@
+
+/* Public portfolio view - separate from Admin.css/App.css */
+.public-portfolio {
+  min-height: 100vh;
+  padding: 0 30px;
+  color: #edf1ff;
+  background: #090f20;
+}
+.public-header {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid rgba(174,190,225,.16);
+}
+.public-brand {
+  color: #f5f7ff;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-decoration: none;
+}
+.public-brand span, .public-portfolio .section-heading h2 span { color: #8b83ff; }
+.public-header nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+.public-header nav a {
+  color: #b8c2d8;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.public-header nav a:hover { color: #fff; }
+.public-header nav .public-admin-link {
+  color: #aaa5ff;
+  font-weight: 700;
+}
+.public-admin-link span { margin-left: 4px; }
+.public-hero { padding: 92px 0 108px; }
+.public-portfolio .eyebrow, .public-portfolio .project-kicker {
+  display: inline-block;
+  color: #70d7d0;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .2em;
+}
+.public-hero h1 {
+  max-width: 850px;
+  margin: 22px 0 18px;
+  color: #f3f5ff;
+  font-size: clamp(42px, 4vw, 78px);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+}
+.public-hero h1 span {
+  color: #9388ff;
+}
+.public-hero p, .public-portfolio .section-heading p {
+  color: #98a5bd;
+  font-size: 14px;
+}
+.public-portfolio .websites-section, .public-portfolio .gallery-section {
+  padding: 12px 0 76px;
+  scroll-margin-top: 28px;
+}
+.public-portfolio .section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+.public-portfolio .section-heading h2 {
+  margin: 10px 0 4px;
+  color: #f2f4ff;
+  font-size: 27px;
+  letter-spacing: -.04em;
+}
+.public-portfolio .project-total {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid rgba(164,180,218,.18);
+  border-radius: 9px;
+  background: rgba(255,255,255,.035);
+  color: #9eabc4;
+  font-size: 11px;
+}
+.public-portfolio .project-total strong { color: #75d9d2; font-size: 16px; }
+.public-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(150px, 190px) minmax(165px, 190px) auto;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.public-toolbar .search-box, .public-toolbar .filter-select {
+  min-width: 0;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid rgba(160,177,215,.18);
+  border-radius: 9px;
+  background: #111b30;
+  color: #8f9db7;
+}
+.public-toolbar .search-box input, .public-toolbar .filter-select select {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #e8edff;
+  font: inherit;
+  font-size: 12px;
+}
+.public-toolbar .filter-select span { white-space: nowrap; font-size: 10px; }
+.public-toolbar .filter-select select option { background: #111b30; color: #fff; }
+.public-toolbar .view-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid rgba(160,177,215,.18);
+  border-radius: 9px;
+  background: #111b30;
+}
+.public-toolbar .view-switch button {
+  min-height: 32px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #9eabc4;
+  cursor: pointer;
+  font-size: 12px;
+}
+.public-toolbar .view-switch button.active {
+  background: #5d61df;
+  color: #fff;
+}
+.public-portfolio .website-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.public-portfolio .public-project-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(166,183,220,.16);
+  border-radius: 13px;
+  background: #111a2d;
+  transition: transform .25s ease, border-color .25s ease;
+}
+.public-portfolio .public-project-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(139,131,255,.55);
+}
+.public-portfolio .public-project-card .website-image {
+  position: relative;
+  height: 205px;
+  overflow: hidden;
+  background: #18243b;
+}
+.public-portfolio .public-project-card .website-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+}
+.public-portfolio .public-project-card .website-info { padding: 18px; }
+.public-portfolio .website-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.public-portfolio .website-title h3 {
+  margin: 7px 0 0;
+  color: #f0f3ff;
+  font-size: 17px;
+}
+.public-portfolio .website-description {
+  min-height: 42px;
+  margin: 12px 0;
+  color: #a5b0c7;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.public-portfolio .category-tags, .public-portfolio .technology-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+.public-portfolio .category-tags span, .public-portfolio .technology-tags span {
+  padding: 5px 8px;
+  border: 1px solid rgba(159,176,216,.14);
+  border-radius: 5px;
+  background: rgba(255,255,255,.035);
+  color: #b9c4da;
+  font-size: 10px;
+}
+.public-portfolio .public-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(160,177,215,.13);
+}
+.public-portfolio .card-url {
+  overflow: hidden;
+  color: #7787a5;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.public-portfolio .text-link-btn {
+  flex: 0 0 auto;
+  color: #9d97ff;
+  font-size: 11px;
+  text-decoration: none;
+}
+.public-portfolio .website-grid.list-view {
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.public-portfolio .website-grid.list-view .public-project-card {
+  display: grid;
+  grid-template-columns: minmax(220px, 34%) minmax(0, 1fr);
+  align-items: stretch;
+}
+.public-portfolio .website-grid.list-view .website-image {
+  height: 100%;
+  min-height: 210px;
+}
+.public-portfolio .website-grid.list-view .website-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 24px;
+}
+.public-portfolio .website-grid.list-view .website-description { min-height: 0; }
+.public-portfolio .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.public-portfolio .gallery-card {
+  overflow: hidden;
+  border: 1px solid rgba(166,183,220,.16);
+  border-radius: 12px;
+  background: #111a2d;
+}
+.public-portfolio .gallery-image {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: #17223a;
+  cursor: zoom-in;
+}
+.public-portfolio .gallery-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform .35s ease;
+}
+.public-portfolio .gallery-image:hover img { transform: scale(1.04); }
+.public-portfolio .gallery-card-info { padding: 14px 16px; }
+.public-portfolio .gallery-card-info h3 { margin: 6px 0 0; color: #eef1ff; font-size: 14px; }
+.public-portfolio .gallery-load-more {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 22px;
+  color: #8e9bb5;
+  font-size: 12px;
+}
+.public-portfolio .gallery-load-actions { display: flex; gap: 8px; }
+.public-portfolio .empty-state {
+  padding: 42px 20px;
+  border: 1px dashed rgba(160,177,215,.22);
+  border-radius: 12px;
+  color: #aab5ca;
+  text-align: center;
+}
+.public-portfolio .footer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 72px;
+  border-top: 1px solid rgba(174,190,225,.16);
+  color: #8391aa;
+  font-size: 11px;
+}
+.public-portfolio .footer i { flex: 1; }
+.public-portfolio .footer-mark { color: #928aff; font-weight: 800; font-size: 18px; }
+@media (max-width: 950px) {
+  .public-portfolio .website-grid, .public-portfolio .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .public-toolbar { grid-template-columns: 1fr 1fr; }
+  .public-toolbar .search-box { grid-column: 1 / -1; }
+}
+@media (max-width: 620px) {
+  .public-portfolio { padding: 0 16px; }
+  .public-header { align-items: flex-start; flex-direction: column; padding: 18px 0; }
+  .public-header nav { gap: 16px; }
+  .public-hero { padding: 68px 0 74px; }
+  .public-portfolio .website-grid, .public-portfolio .gallery-grid { grid-template-columns: 1fr; }
+  .public-toolbar { grid-template-columns: 1fr; }
+  .public-toolbar .search-box { grid-column: auto; }
+  .public-portfolio .website-grid.list-view .public-project-card { grid-template-columns: 1fr; }
+  .public-portfolio .website-grid.list-view .website-image { height: 190px; min-height: 0; }
+  .public-portfolio .section-heading { align-items: flex-start; }
+  .public-portfolio .gallery-load-more { align-items: flex-start; flex-direction: column; }
+  .public-portfolio .footer { flex-wrap: wrap; padding: 18px 0; }
+}
+
+
+/* Controls shown only to an authenticated admin on the public view */
+.public-admin-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.public-admin-view-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  border: 1px solid rgba(160,177,215,.18);
+  border-radius: 9px;
+  background: #111b30;
+}
+.public-admin-view-switch a,
+.public-admin-view-switch span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 11px;
+  border-radius: 6px;
+  color: #aeb9d0;
+  font-size: 11px;
+  text-decoration: none;
+}
+.public-admin-view-switch a:hover { color: #fff; }
+.public-admin-view-switch span.active {
+  color: #fff;
+  background: #5d61df;
+}
+.public-logout-link {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid rgba(255,120,135,.28);
+  border-radius: 7px;
+  color: #ff9ca8;
+  background: rgba(255,90,110,.07);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.public-logout-link:hover { background: rgba(255,90,110,.14); }
+@media (max-width: 620px) {
+  .public-admin-controls { flex-wrap: wrap; }
+  .public-admin-view-switch a,
+  .public-admin-view-switch span { padding: 0 8px; }
+}
