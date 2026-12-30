@@ -7,7 +7,7 @@
   background: #090f20;
 }
 .public-header {
-  min-height: 68px;
+  min-height: 100px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -64,7 +64,7 @@
   font-size: 14px;
 }
 .public-portfolio .websites-section, .public-portfolio .gallery-section {
-  padding: 12px 0 76px;
+  padding: 0;
   scroll-margin-top: 28px;
 }
 .public-portfolio .section-heading {
@@ -121,7 +121,9 @@
   font-size: 12px;
 }
 .public-toolbar .filter-select span { white-space: nowrap; font-size: 10px; }
-.public-toolbar .filter-select select option { background: #111b30; color: #fff; }
+.public-toolbar .filter-select select option { background: #111b30;
+  color: #fff;
+  font-size: 14px; }
 .public-toolbar .view-switch {
   display: inline-flex;
   align-items: center;
